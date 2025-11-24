@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steven Cole - Software Developer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h1>Steven Cole</h1>
+            <p>Software Developer | Web & App Design | Game Design Enthusiast</p>
+        </section>
+
+                <section id="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <img src="images/placeholder-profile.png" alt="Steven Cole" class="profile-pic">
+                <p>My name is Steven Cole, I am 32 years old from Alberta, Canada. I am in my final term at SAIT (Southern Alberta Institute of Technology) for my Software Development diploma. I specialize in Web Design and Development, as well as App Design and Development. I have a passion for Game Design, primarily with Unreal Engine.</p>
+            </div>
+        </section>
+
+        <section id="portfolio">
+            <h2>Portfolio</h2>
+            <div class="portfolio-categories">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="web">Web Design</button>
+                <button class="category-btn" data-category="app">App Development</button>
+                <button class="category-btn" data-category="game">Game Design</button>
+                <button class="category-btn" data-category="uiux">UI/UX</button>
+                 <button class="category-btn" data-category="other">Other</button>
+            </div>
+                        <div class="portfolio-grid">
+                <div class="portfolio-item web"><img src="images/placeholder.png" alt="Web Design Project"></div>
+                <div class="portfolio-item app"><img src="images/placeholder.png" alt="App Development Project"></div>
+                <div class="portfolio-item game"><img src="images/placeholder.png" alt="Game Design Project"></div>
+                <div class="portfolio-item uiux"><img src="images/placeholder.png" alt="UI/UX Project"></div>
+                <div class="portfolio-item other"><img src="images/placeholder.png" alt="Other Project"></div>
+                <div class="portfolio-item web"><img src="images/placeholder.png" alt="Web Design Project"></div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form id="contact-form">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+            <div class="social-media">
+                <a href="#">LinkedIn</a>
+                <a href="#">GitHub</a>
+                <a href="#">Twitter</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Steven Cole. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
